@@ -54,7 +54,7 @@ for team in teams:
 ```
 
 
-### 2. Loading all summary statistics for each player we loaded in step 1.
+### 3. Loading all summary statistics for each player we loaded in step 2.
 
 This uses the query builder `SeasonQuery` along with `FranchiseQuery` to load the summary stats for each player.  Note, some roster players who have not seen gametime will not appear here so expect nulls.
 
