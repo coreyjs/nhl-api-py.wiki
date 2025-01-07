@@ -20,13 +20,16 @@ Example Output:
  'common_name': 'Capitals',
  'abbr': 'WSH',
  'logo': 'https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg',
- 'franchise_id': 24},
+ 'franchise_id': 24
+},
 ...
 ]
 ```
 
 
 ### 2. Loading all roster players from each team for a given season.  This uses the `teams.roster` endpoint.
+
+*This also assumes you have pandas installed and imported.  If not you can just remove the pd stuff and have it work on lists.*
 
 ```python
 def clean_name(ntype, name):
