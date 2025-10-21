@@ -51,8 +51,7 @@ def load_summary_statistics_for_skaters(season_start, season_end, limit: int = 1
 summary_stats = summary_stats = load_summary_statistics_for_skaters(season_start="20252026", season_end="20252026")
 summary_stats[0]
 
-```json
-
+```
 {'assists': 10,
  'evGoals': 6,
  'evPoints': 8,
