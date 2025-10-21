@@ -48,6 +48,36 @@ def load_summary_statistics_for_skaters(season_start, season_end, limit: int = 1
     return all_data
 
 ```
+summary_stats = summary_stats = load_summary_statistics_for_skaters(season_start="20252026", season_end="20252026")
+summary_stats[0]
+
+```json
+
+{'assists': 10,
+ 'evGoals': 6,
+ 'evPoints': 8,
+ 'faceoffWinPct': 0.51587,
+ 'gameWinningGoals': 1,
+ 'gamesPlayed': 7,
+ 'goals': 6,
+ 'lastName': 'Eichel',
+ 'otGoals': 0,
+ 'penaltyMinutes': 0,
+ 'playerId': 8478403,
+ 'plusMinus': 7,
+ 'points': 16,
+ 'pointsPerGame': 2.28571,
+ 'positionCode': 'C',
+ 'ppGoals': 0,
+ 'ppPoints': 8,
+ 'shGoals': 0,
+ 'shPoints': 0,
+ 'shootingPct': 0.17647,
+ 'shootsCatches': 'R',
+ 'shots': 34,
+ 'skaterFullName': 'Jack Eichel',
+ 'timeOnIcePerGame': 1248.4285}
+```
 
 
 
